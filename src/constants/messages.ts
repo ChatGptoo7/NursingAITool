@@ -1,0 +1,83 @@
+export const USER_MESSAGES = {
+    EMAIL_ALREADY_EXISTS: "User with this email already exists",
+    CREATED_SUCCESSFULLY: "User created successfully",
+    INVALID_CREDENTIALS: "Invalid email or password",
+    ACCOUNT_DISABLED: "Account is disabled",
+    ROLE_NOT_ASSIGNED: "Role not assigned to user",
+    LOGIN_SUCCESS: "Login successful",
+    USER_FETCHED_SUCCESSFULLY: "User details fetched successfully",
+    USER_NOT_FOUND: "User not found",
+    UNAUTHORIZED: "Unauthorized access",
+    USERS_FETCHED_SUCCESSFULLY: "Users fetched successfully",
+    USER_STATUS_UPDATED_SUCCESSFULLY: "User status updated successfully",
+    USER_STATUS_ALREADY_UPDATED: "User status is already up to date",
+    USER_UPDATED_SUCCESSFULLY: "User updated successfully",
+    PASSWORD_UPDATED_SUCCESSFULLY: "Password updated successfully",
+    ONLY_ADMIN_CAN_SEE_THIS: "Only admin can see this",
+    ADMIN_COUNT_FETCHED_SUCCESSFULLY: "Admin count fetched successfully",
+    DASHBOARD_COUNT_FETCHED: "Dashboard count fetched successfully",
+    INVALID_DASHBOARD_KEY: "Invalid dashboard key",
+    NEW_PASSWORD_SAME_AS_OLD: "New password must be different from the old password",
+    INVALID_OLD_PASSWORD: "Old password is incorrect",
+    OTP_SENT_SUCCESSFULLY: "OTP sent successfully",
+    OTP_SEND_FAILED: "Failed to send OTP",
+    OTP_VERIFIED_SUCCESSFULLY: "OTP verified successfully",
+    INVALID_OTP: "Invalid OTP",
+    OTP_EXPIRED_OR_INVALID: "OTP expired or invalid",
+    NURSE_DELETED_SUCCESSFULLY: "Nurse deleted successfully",
+    INVALID_USER_TYPE: "Invalid user type",
+    USER_ALREADY_DELETED: "User already deleted",
+    BULK_UPLOAD_COMPLETED: "Bulk nurse upload completed successfully",
+    ADMIN_AND_NURSES_DEACTIVATED_SUCCESSFULLY: "Admin and invited nurses deactivated successfully",
+    UNAUTHORIZED_ACTION: "Only super admin can perform this action",
+    ADMIN_ACTIVATED_SUCCESSFULLY: "Admin activated successfully",
+
+};
+
+export const ROLE_MESSAGES = {
+    SYSTEM_ADMIN_NOT_FOUND: "System Admin role not found",
+    ROLE_INACTIVE_OR_MISSING: "User role is inactive or missing",
+    ROLE_ALREADY_EXISTS: "This role already exist",
+    ROLE_CREATED_SUCCESSFULLY: "Role Created Successfully",
+    ROLES_FETCHED_SUCCESSFULLY: "Roles Fetched Successfully"
+};
+export const AUTH_MESSAGES = {
+    AUTH_REQUIRED: "Authentication required",
+    INVALID_TOKEN: "Invalid or expired token",
+};
+
+export const SUPER_ADMIN_MESSAGES = {
+    CREATED_SUCCESSFULLY: "Super admin created successfully",
+    ALREADY_EXISTS: "Super admin with this email already exists",
+    LOGIN_SUCCESS: "Super admin logged in successfully",
+    NOT_FOUND: "Super admin not found",
+    INVALID_LOGIN: "Invalid login credentials"
+};
+
+export const DOCUMENT_MESSAGES = {
+    NOT_FOUND: "Document not found",
+    FORBIDDEN: "You are not allowed to access this document",
+    INVALID_STATUS: "Document is not in a valid state for this action",
+    SOURCE_MISSING: "Source document is missing",
+    EXTRACTION_FAILED: "Failed to extract text from document",
+    TEXT_EXTRACTED: "Text extracted successfully",
+    UPLOAD_SUCCESS: "Documents uploaded successfully",
+    JOB_NOT_FOUND: "Document job not found",
+    REPORT_NOT_READY: "Resultant report is not ready",
+    JOB_EXPIRED: "Document has expired",
+    DOWNLOAD_URL_GENERATED: "Download URL generated",
+    REPORT_GENERATED: "Report generated successfully",
+    REPORT_FAILED: "Report generation failed",
+    GEMINI_LIMIT_EXCEEDED: "Gemini API limit exceeded",
+    EMPTY_EXTRACTED_TEXT: "Extracted text is empty",
+    INVALID_NURSE_ID: "Invalid nurseId",
+    COUNT_FETCHED_SUCCESSFULLY: "Document count fetched successfully",
+    SUMMARY_EXTRACTED: "Summary extracted successfully",
+    PATIENT_DETAILS_UPDATED: "Patient details updated successfully",
+    DELETED_SUCCESSFULLY: "Document deleted successfully",
+    LIST_FETCHED_SUCCESSFULLY: "Nurse documents list fetched successfully",
+    FETCH_SUCCESSFULLY: "Document fetched successfully",
+    DOCUMENT_REQUIRED: "At least one document is required",
+    ONLY_PDF_ALLOWED: "Only PDF documents are allowed",
+};
+
